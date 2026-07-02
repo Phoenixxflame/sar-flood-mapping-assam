@@ -1,0 +1,10 @@
+{
+  "polarization": "VV",
+  "otsu_db_pre": -11.748,
+  "otsu_db_during": -12.046,
+  "pre_date": "2017-07-31",
+  "during_date": "2017-08-12",
+  "water_pre_px": 1395650,
+  "water_during_px": 2847683,
+  "flood_change_px": 1517782
+}

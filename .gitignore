@@ -1,0 +1,24 @@
+# cached raw open data (re-downloadable; never committed)
+data/raw/
+# large intermediate rasters
+data/processed/*.tif
+# large, regenerable vector deliverables
+results/flood_extent.gpkg
+results/agreement.gpkg
+results/_zones.gpkg
+# python / scratch
+__pycache__/
+*.pyc
+.venv/
+*.gpkg-wal
+*.gpkg-shm
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/processed/*
+*.gpkg
+!data/raw/.gitkeep
+!data/processed/.gitkeep

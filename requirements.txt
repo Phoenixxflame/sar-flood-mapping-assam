@@ -1,0 +1,13 @@
+numpy
+scipy
+pandas
+rasterio
+geopandas
+rasterstats
+scikit-learn
+scikit-image
+matplotlib
+folium
+shapely
+pyproj
+pysheds
